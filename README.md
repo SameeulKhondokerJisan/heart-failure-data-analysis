@@ -6,10 +6,10 @@ Exploratory analysis of 12 clinical features of 299 heart-failure patients (corr
 
 ## Dataset
 
-- **File**: `heart_failure_clinical_records_dataset.csv` (299 patients)
-- **Source**: [Kaggle, Heart Failure Prediction dataset](https://www.kaggle.com/code/karnikakapoor/heart-failure-prediction-ann/input)
-- **Features**: `age`, `anaemia`, `creatinine_phosphokinase`, `diabetes`, `ejection_fraction`, `high_blood_pressure`, `platelets`, `serum_creatinine`, `serum_sodium`, `sex`, `smoking`, `time`
-- **Target**: `DEATH_EVENT` (binary)
+- File: `heart_failure_clinical_records_dataset.csv` (299 patients)
+- Source: [Kaggle, Heart Failure Prediction dataset](https://www.kaggle.com/code/karnikakapoor/heart-failure-prediction-ann/input)
+- Features: `age`, `anaemia`, `creatinine_phosphokinase`, `diabetes`, `ejection_fraction`, `high_blood_pressure`, `platelets`, `serum_creatinine`, `serum_sodium`, `sex`, `smoking`, `time`
+- Target: `DEATH_EVENT` (binary)
 
 ## Method
 
@@ -49,4 +49,4 @@ Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Jupyter
 
 ## Author
 
-Sameeul Khondoker Jisan · [Portfolio](https://sameeulkhondokerjisan.github.io/my-portfolio/) · [LinkedIn](https://www.linkedin.com/in/mrkhondoker/)
+Sameeul Khondoker Jisan ([portfolio](https://sameeulkhondokerjisan.github.io/my-portfolio/), [LinkedIn](https://www.linkedin.com/in/mrkhondoker/))
